@@ -1,3 +1,10 @@
+arc-icon-theme (20161113+grm4u1) unstable; urgency=medium
+
+  [ cjheo ]
+  * [b2656fa2] Rebased on gooroom-4.0
+
+ -- Gooroom Autobuilder <jenkins@gooroom.kr>  Sat, 09 Mar 2024 18:41:08 +0900
+
 arc-icon-theme (20161113+grm3u1) unstable; urgency=medium
 
   [ jongkyung.woo ]
