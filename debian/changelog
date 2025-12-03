@@ -1,3 +1,9 @@
+arc-icon-theme (20251203+grm5~alpha1) unstable; urgency=medium
+
+  * Update version to gooroom-5.0 alpha1 release
+
+ -- jongkyung.woo <jkwoo@gooroom.kr>  Wed, 03 Dec 2025 13:51:37 +0900
+
 arc-icon-theme (20161113+grm3u1) unstable; urgency=medium
 
   [ jongkyung.woo ]

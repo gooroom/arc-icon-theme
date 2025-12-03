@@ -4,7 +4,7 @@ Priority: extra
 Maintainer: gooroom <gooroom@gooroom.kr>
 Build-Depends: debhelper-compat (= 13),
                gtk-update-icon-cache,
-Standards-Version: 4.6.2
+Standards-Version: 4.7.0
 Homepage: https://github.com/horst3180/arc-icon-theme
 Vcs-Git: https://git.gooroom.kr/arc-icon-theme.git
 #Vcs-Browser: https://anonscm.debian.org/cgit/collab-maint/arc-icon-theme.git
