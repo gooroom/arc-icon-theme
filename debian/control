@@ -1,7 +1,8 @@
 Source: arc-icon-theme
 Section: misc
 Priority: extra
-Maintainer: gooroom <gooroom@gooroom.kr>
+Maintainer: Gooroom <gooroom@gooroom.kr>
+XSBC-Original-Maintainer: gooroom <gooroom@gooroom.kr>
 Build-Depends: debhelper-compat (= 13),
                gtk-update-icon-cache,
 Standards-Version: 4.7.0

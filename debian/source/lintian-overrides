@@ -1,0 +1,4 @@
+arc-icon-theme source: no-nmu-in-changelog
+arc-icon-theme source: source-nmu-has-incorrect-version-number
+arc-icon-theme source: latest-debian-changelog-entry-without-new-date
+arc-icon-theme source: unknown-field Original-Maintainer
